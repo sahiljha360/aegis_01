@@ -1,0 +1,731 @@
+{
+  "suspicious_accounts": [
+    {
+      "account_id": "ACC_063",
+      "suspicion_score": 91.51,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_001"
+    },
+    {
+      "account_id": "ACC_064",
+      "suspicion_score": 91.51,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_001"
+    },
+    {
+      "account_id": "ACC_065",
+      "suspicion_score": 91.51,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_001"
+    },
+    {
+      "account_id": "ACC_066",
+      "suspicion_score": 91.51,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_001"
+    },
+    {
+      "account_id": "ACC_025",
+      "suspicion_score": 75.31,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_002"
+    },
+    {
+      "account_id": "ACC_026",
+      "suspicion_score": 75.31,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_002"
+    },
+    {
+      "account_id": "ACC_027",
+      "suspicion_score": 75.31,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_002"
+    },
+    {
+      "account_id": "ACC_028",
+      "suspicion_score": 75.31,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_002"
+    },
+    {
+      "account_id": "ACC_029",
+      "suspicion_score": 75.31,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_002"
+    },
+    {
+      "account_id": "ACC_059",
+      "suspicion_score": 72.52,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_003"
+    },
+    {
+      "account_id": "ACC_060",
+      "suspicion_score": 72.52,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_003"
+    },
+    {
+      "account_id": "ACC_061",
+      "suspicion_score": 72.52,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_003"
+    },
+    {
+      "account_id": "ACC_062",
+      "suspicion_score": 72.52,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_003"
+    },
+    {
+      "account_id": "ACC_040",
+      "suspicion_score": 72.05,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_004"
+    },
+    {
+      "account_id": "ACC_041",
+      "suspicion_score": 72.05,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_004"
+    },
+    {
+      "account_id": "ACC_042",
+      "suspicion_score": 72.05,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_004"
+    },
+    {
+      "account_id": "ACC_043",
+      "suspicion_score": 72.05,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_004"
+    },
+    {
+      "account_id": "ACC_001",
+      "suspicion_score": 70.0,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_3",
+        "high_velocity"
+      ],
+      "ring_id": "RING_009"
+    },
+    {
+      "account_id": "ACC_073",
+      "suspicion_score": 68.48,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_005"
+    },
+    {
+      "account_id": "ACC_074",
+      "suspicion_score": 68.48,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_005"
+    },
+    {
+      "account_id": "ACC_075",
+      "suspicion_score": 68.48,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_005"
+    },
+    {
+      "account_id": "ACC_076",
+      "suspicion_score": 68.48,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_005"
+    },
+    {
+      "account_id": "ACC_030",
+      "suspicion_score": 67.41,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_006"
+    },
+    {
+      "account_id": "ACC_031",
+      "suspicion_score": 67.41,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_006"
+    },
+    {
+      "account_id": "ACC_032",
+      "suspicion_score": 67.41,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_006"
+    },
+    {
+      "account_id": "ACC_033",
+      "suspicion_score": 67.41,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_006"
+    },
+    {
+      "account_id": "ACC_009",
+      "suspicion_score": 66.5,
+      "detected_patterns": [
+        "smurf_fan_in",
+        "shell_chain_depth_5"
+      ],
+      "ring_id": "RING_013"
+    },
+    {
+      "account_id": "ACC_051",
+      "suspicion_score": 66.26,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_007"
+    },
+    {
+      "account_id": "ACC_052",
+      "suspicion_score": 66.26,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_007"
+    },
+    {
+      "account_id": "ACC_053",
+      "suspicion_score": 66.26,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_007"
+    },
+    {
+      "account_id": "ACC_054",
+      "suspicion_score": 66.26,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_007"
+    },
+    {
+      "account_id": "ACC_002",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_3",
+        "high_velocity"
+      ],
+      "ring_id": "RING_010"
+    },
+    {
+      "account_id": "ACC_003",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_3",
+        "high_velocity"
+      ],
+      "ring_id": "RING_010"
+    },
+    {
+      "account_id": "ACC_004",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_011"
+    },
+    {
+      "account_id": "ACC_005",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_011"
+    },
+    {
+      "account_id": "ACC_006",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_011"
+    },
+    {
+      "account_id": "ACC_007",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_011"
+    },
+    {
+      "account_id": "ACC_035",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_3",
+        "high_velocity"
+      ],
+      "ring_id": "RING_009"
+    },
+    {
+      "account_id": "ACC_050",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "cycle_length_3",
+        "high_velocity"
+      ],
+      "ring_id": "RING_009"
+    },
+    {
+      "account_id": "ACC_055",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_008"
+    },
+    {
+      "account_id": "ACC_056",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_008"
+    },
+    {
+      "account_id": "ACC_057",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_008"
+    },
+    {
+      "account_id": "ACC_058",
+      "suspicion_score": 65.0,
+      "detected_patterns": [
+        "high_retention",
+        "high_velocity",
+        "cycle_length_4"
+      ],
+      "ring_id": "RING_008"
+    },
+    {
+      "account_id": "ACC_077",
+      "suspicion_score": 55.0,
+      "detected_patterns": [
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_012"
+    },
+    {
+      "account_id": "ACC_078",
+      "suspicion_score": 55.0,
+      "detected_patterns": [
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_012"
+    },
+    {
+      "account_id": "ACC_079",
+      "suspicion_score": 55.0,
+      "detected_patterns": [
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_012"
+    },
+    {
+      "account_id": "ACC_080",
+      "suspicion_score": 55.0,
+      "detected_patterns": [
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_012"
+    },
+    {
+      "account_id": "ACC_081",
+      "suspicion_score": 55.0,
+      "detected_patterns": [
+        "cycle_length_5",
+        "high_velocity"
+      ],
+      "ring_id": "RING_012"
+    },
+    {
+      "account_id": "ACC_020",
+      "suspicion_score": 44.2,
+      "detected_patterns": [
+        "shell_chain_depth_5"
+      ],
+      "ring_id": "RING_013"
+    },
+    {
+      "account_id": "ACC_021",
+      "suspicion_score": 44.2,
+      "detected_patterns": [
+        "shell_chain_depth_5"
+      ],
+      "ring_id": "RING_013"
+    },
+    {
+      "account_id": "ACC_022",
+      "suspicion_score": 44.2,
+      "detected_patterns": [
+        "shell_chain_depth_5"
+      ],
+      "ring_id": "RING_013"
+    },
+    {
+      "account_id": "ACC_023",
+      "suspicion_score": 44.2,
+      "detected_patterns": [
+        "shell_chain_depth_5"
+      ],
+      "ring_id": "RING_013"
+    },
+    {
+      "account_id": "ACC_024",
+      "suspicion_score": 44.2,
+      "detected_patterns": [
+        "shell_chain_depth_5"
+      ],
+      "ring_id": "RING_013"
+    },
+    {
+      "account_id": "ACC_068",
+      "suspicion_score": 41.24,
+      "detected_patterns": [
+        "shell_chain_depth_4"
+      ],
+      "ring_id": "RING_014"
+    },
+    {
+      "account_id": "ACC_069",
+      "suspicion_score": 41.24,
+      "detected_patterns": [
+        "shell_chain_depth_4"
+      ],
+      "ring_id": "RING_014"
+    },
+    {
+      "account_id": "ACC_070",
+      "suspicion_score": 41.24,
+      "detected_patterns": [
+        "shell_chain_depth_4"
+      ],
+      "ring_id": "RING_014"
+    },
+    {
+      "account_id": "ACC_071",
+      "suspicion_score": 41.24,
+      "detected_patterns": [
+        "shell_chain_depth_4"
+      ],
+      "ring_id": "RING_014"
+    },
+    {
+      "account_id": "ACC_072",
+      "suspicion_score": 41.24,
+      "detected_patterns": [
+        "shell_chain_depth_4"
+      ],
+      "ring_id": "RING_014"
+    }
+  ],
+  "fraud_rings": [
+    {
+      "ring_id": "RING_001",
+      "member_accounts": [
+        "ACC_063",
+        "ACC_064",
+        "ACC_065",
+        "ACC_066"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 86.51
+    },
+    {
+      "ring_id": "RING_002",
+      "member_accounts": [
+        "ACC_025",
+        "ACC_026",
+        "ACC_027",
+        "ACC_028",
+        "ACC_029"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 70.31
+    },
+    {
+      "ring_id": "RING_003",
+      "member_accounts": [
+        "ACC_059",
+        "ACC_060",
+        "ACC_061",
+        "ACC_062"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 67.52
+    },
+    {
+      "ring_id": "RING_004",
+      "member_accounts": [
+        "ACC_040",
+        "ACC_041",
+        "ACC_042",
+        "ACC_043"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 67.05
+    },
+    {
+      "ring_id": "RING_005",
+      "member_accounts": [
+        "ACC_073",
+        "ACC_074",
+        "ACC_075",
+        "ACC_076"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 63.48
+    },
+    {
+      "ring_id": "RING_006",
+      "member_accounts": [
+        "ACC_030",
+        "ACC_031",
+        "ACC_032",
+        "ACC_033"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 62.41
+    },
+    {
+      "ring_id": "RING_007",
+      "member_accounts": [
+        "ACC_051",
+        "ACC_052",
+        "ACC_053",
+        "ACC_054"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 61.26
+    },
+    {
+      "ring_id": "RING_008",
+      "member_accounts": [
+        "ACC_055",
+        "ACC_056",
+        "ACC_057",
+        "ACC_058"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 60.0
+    },
+    {
+      "ring_id": "RING_009",
+      "member_accounts": [
+        "ACC_001",
+        "ACC_035",
+        "ACC_050"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 60.0
+    },
+    {
+      "ring_id": "RING_010",
+      "member_accounts": [
+        "ACC_001",
+        "ACC_002",
+        "ACC_003"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 60.0
+    },
+    {
+      "ring_id": "RING_011",
+      "member_accounts": [
+        "ACC_004",
+        "ACC_005",
+        "ACC_006",
+        "ACC_007"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 60.0
+    },
+    {
+      "ring_id": "RING_012",
+      "member_accounts": [
+        "ACC_077",
+        "ACC_078",
+        "ACC_079",
+        "ACC_080",
+        "ACC_081"
+      ],
+      "pattern_type": "cycle",
+      "risk_score": 50.0
+    },
+    {
+      "ring_id": "RING_013",
+      "member_accounts": [
+        "ACC_009",
+        "ACC_020",
+        "ACC_021",
+        "ACC_022",
+        "ACC_023",
+        "ACC_024"
+      ],
+      "pattern_type": "chain",
+      "risk_score": 39.2
+    },
+    {
+      "ring_id": "RING_014",
+      "member_accounts": [
+        "ACC_068",
+        "ACC_069",
+        "ACC_070",
+        "ACC_071",
+        "ACC_072"
+      ],
+      "pattern_type": "chain",
+      "risk_score": 36.24
+    },
+    {
+      "ring_id": "RING_015",
+      "member_accounts": [
+        "ACC_009"
+      ],
+      "pattern_type": "smurf",
+      "risk_score": 56.5
+    }
+  ],
+  "summary": {
+    "total_accounts_analyzed": 81,
+    "suspicious_accounts_flagged": 58,
+    "fraud_rings_detected": 15,
+    "processing_time_seconds": 0.01
+  }
+}
